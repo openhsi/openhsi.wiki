@@ -20,7 +20,8 @@ Install all python dependancies for OpenHSI (excepts cameras) and 6SV.
 
     conda env create -f environment.yml
 
-### Setup via pip
+### via pip (if using alternative enviroment)
+Note if using raspi system python, some dependencies need to be installed using `apt install python-opencv` etc.
 
     pip install -e .
 
