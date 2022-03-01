@@ -41,6 +41,10 @@ On Ubuntu system this can be done using (you may want to set this up to occur on
     
     sudo ip link set eth0 mtu 9000
 
+On a Pi4, using Raspberry Pi OS, some additional effort is required.
+
+    https://support.thinklucid.com/knowledgebase/jumbo-frames-on-raspberry-pi/
+
 
 
 
