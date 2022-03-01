@@ -1,0 +1,45 @@
+# Requirements
+- Raspberry Pi Running Raspian or Ubuntu 18.04 (recommend full 64 bit versions)
+
+# Python Environment
+The raspi system python is not always the most user friendly if any packages are not available pre-compiled, so using an alternative environment is recommended.
+We recommend miniconda (https://docs.conda.io/en/latest/miniconda.html) or Miniforge (https://github.com/conda-forge/miniforge) as the base environment for minimal effort. However any modern python install (py>3.7) should work.
+
+## Miniforge/Miniconda
+Miniforge3 is great lightweight option to get a new python environment up and running that will not interfere with the system one. You can download this from here https://github.com/conda-forge/miniforge#download and then install follow instructions.
+For the raspi install it should look something like:
+
+```
+wget "https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-$(uname)-$(uname -m).sh"
+bash Miniforge3-$(uname)-$(uname -m).sh
+```
+
+## Install OpenHSI
+### via conda
+Install all python dependancies for OpenHSI (excepts cameras) and 6SV.
+
+    conda env create -f environment.yml
+
+### Setup via pip
+
+    pip install -e .
+
+#### Install 6SV (only needed for pip install)
+
+    git clone https://github.com/robintw/6S.git
+    cd 6S
+    cmake -D CMAKE_INSTALL_PREFIX=/usr/local .
+
+
+## Install LUCIDVISION SDK (Sydney Photonics/Robonation OpenHSI)
+The Robonation OpenHSI uses the detectr fromLucid Vision systems. The full SDK is required to use the sensor with the OpenHSI libary. This can be aquirred from https://thinklucid.com/downloads-hub/.
+
+To ensure opitmal performace you need to make sure your GigE link is setup for jumbo packets.
+
+On Ubuntu system this can be done using (you may want to set this up to occur on startup):
+    
+    sudo ip link set eth0 mtu 9000
+
+
+
+
