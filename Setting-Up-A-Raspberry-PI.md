@@ -33,9 +33,9 @@ Note if using raspi system python, some dependencies need to be installed using 
 
 
 ## Install LUCIDVISION SDK (Sydney Photonics/Robonation OpenHSI)
-The Robonation OpenHSI uses the detectr fromLucid Vision systems. The full SDK is required to use the sensor with the OpenHSI libary. This can be aquirred from https://thinklucid.com/downloads-hub/.
+The Robonation OpenHSI uses the detector from Lucid Vision systems. The full SDK is required to use the sensor with the OpenHSI libary. This can be acquired from https://thinklucid.com/downloads-hub/.
 
-To ensure opitmal performace you need to make sure your GigE link is setup for jumbo packets.
+To ensure optimal performance you need to make sure your GigE link is setup for jumbo packets.
 
 On Ubuntu system this can be done using (you may want to set this up to occur on startup):
     
