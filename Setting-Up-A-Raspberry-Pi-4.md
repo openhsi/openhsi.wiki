@@ -3,7 +3,7 @@
 
 # Python Environment
 The raspi system python is not always the most user friendly if any packages are not available pre-compiled, so using an alternative environment is recommended.
-We recommend miniconda (https://docs.conda.io/en/latest/miniconda.html) or Miniforge (https://github.com/conda-forge/miniforge) as the base environment for minimal effort. However any modern python install (py>3.7) should work.
+I good option is using Miniforge (https://github.com/conda-forge/miniforge) as the base environment for minimal effort. However any modern python install (py>3.7) should work.
 
 https://pythonspeed.com/articles/conda-vs-pip/
 
