@@ -26,7 +26,7 @@ or using environment.yml in the main repo
 
     conda env create -f environment.yml
 
-### via pip (if using alternative enviroment)
+### via pip
 Note if using raspi system python, some dependencies need to be installed using `apt install python-opencv` etc.
 
     pip install -e .
