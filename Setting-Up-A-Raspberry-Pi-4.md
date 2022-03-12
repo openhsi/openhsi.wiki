@@ -1,5 +1,5 @@
 # Requirements
-- Raspberry Pi Running Raspian or Ubuntu 18.04 (recommend full 64 bit versions)
+- Raspberry Pi Running Raspberry Pi OS (Raspbian) or Ubuntu 18.04 (using full 64 bit versions).
 
 # Python Environment
 The raspi system python is not always the most user friendly if any packages are not available pre-compiled, so using an alternative environment is recommended.
@@ -18,7 +18,11 @@ bash Miniforge3-$(uname)-$(uname -m).sh
 
 ## Install OpenHSI
 ### via conda
-Install all python dependancies for OpenHSI (excepts cameras) and 6SV.
+Create and new environment and install OpenHSI (including python dependancies and 6SV, except for cameras). You can change python version as required as well.
+
+    conda create -n openhsi python=3.8 openhsi
+
+or using environment.yml in the main repo
 
     conda env create -f environment.yml
 
