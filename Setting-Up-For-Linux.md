@@ -27,7 +27,14 @@ https://pythonspeed.com/articles/conda-vs-pip/ - some notes on conda vs pip.
 ```bash
 pyenv install miniforge
 ```
+And then use conda later.
 
+## cpython with pyenv
+
+```bash
+pyenv install 3.8.12
+```
+And the use pip later. 
 
 ### Miniforge - Manual
 Miniforge3 is great lightweight option to get a new python environment up and running that will not interfere with the system one. You can download this from here https://github.com/conda-forge/miniforge#download and then install follow instructions.
