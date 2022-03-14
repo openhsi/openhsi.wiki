@@ -62,6 +62,8 @@ conda env create -f environment.yml
 ### via pip
 Note if using raspi system python, some dependencies need to be installed using `apt install python-opencv` etc.
 ```bash
+pyenv virtualenv 3.8.12 openhsi
+pyenv activate openhsi
 pip install openhsi
 ```
 
