@@ -14,8 +14,10 @@ sudo apt-get update; sudo apt-get install make build-essential libssl-dev zlib1g
 curl https://pyenv.run | bash
 
 echo 'export PATH="$HOME/.pyenv/bin:$PATH"' >> ~/.bashrc
-echo 'eval "$(pyenv init -)"' >> ~/.bashrc
+echo 'eval "$(pyenv init --path)"' >> ~/.bashrc
 echo 'eval "$(pyenv virtualenv-init -)"' >> ~/.bashrc
+
+
 source ~/.bashrc
 ```
 
