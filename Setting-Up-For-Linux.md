@@ -1,5 +1,6 @@
 # Requirements
 - Raspberry Pi Running Raspberry Pi OS (Raspbian) or Ubuntu 18.04 (using full 64 bit versions).
+- Ubuntu system
 
 # Python Environment
 The raspi system python is not always the most user friendly if any packages are not available pre-compiled, so using an alternative environment is recommended.
