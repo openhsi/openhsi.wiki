@@ -94,6 +94,11 @@ sudo bash Arena_SDK_ARM64.conf
 
 > Note you must keep the SDK files in the same location you ran this command, or re-run the conf script. No files are copied or moved.
 
+And install the python library (this is the same on conda based or pip based python env):
+```bash
+pip install arena_api-<version>-py3-none-any.whl --no-dependencies
+```
+
 ### Enable Jumbo Packets
 To ensure optimal performance you need to make sure your GigE link is setup for jumbo packets.
 
