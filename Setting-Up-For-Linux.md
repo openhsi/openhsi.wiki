@@ -89,7 +89,7 @@ tar -xf  ArenaSDK_<version>_Linux_<platform>.tar.gz
 And run this installer.
 ```bash
 cd ArenaSDK_Linux_<platform>
-sudo bash Arena_SDK_ARM64.conf
+sudo sh Arena_SDK_<platform>.conf
 ```
 
 > Note you must keep the SDK files in the same location you ran this command, or re-run the conf script. No files are copied or moved.
