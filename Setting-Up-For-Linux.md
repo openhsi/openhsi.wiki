@@ -81,6 +81,19 @@ cmake -D CMAKE_INSTALL_PREFIX=/usr/local .
 
 The Robonation OpenHSI uses the detector from Lucid Vision systems. The full SDK is required to use the sensor with the OpenHSI libary. This can be acquired from https://thinklucid.com/downloads-hub/.
 
+To install, unzip installer, i.e:
+```bash
+tar -xf  ArenaSDK_<version>_Linux_<platform>.tar.gz
+```
+
+And run this installer.
+```bash
+cd ArenaSDK_Linux_<platform>
+sudo bash Arena_SDK_ARM64.conf
+```
+
+> Note you must keep the SDK files in the same location you ran this command, or re-run the conf script. No files are copied or moved.
+
 ### Enable Jumbo Packets
 To ensure optimal performance you need to make sure your GigE link is setup for jumbo packets.
 
