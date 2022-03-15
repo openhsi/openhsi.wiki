@@ -51,7 +51,9 @@ bash Miniforge3-$(uname)-$(uname -m).sh
 ### via conda
 Create and new environment and install OpenHSI (including python dependancies and 6SV, except for cameras). You can change python version as required as well.
 ```bash
+pyenv activate miniforge3
 conda create -n openhsi python=3.8 openhsi
+conda activate openhsi
 ```
 
 or using environment.yml in the main repo
