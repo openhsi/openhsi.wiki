@@ -29,7 +29,7 @@ https://pythonspeed.com/articles/conda-vs-pip/ - some notes on conda vs pip.
 ## Miniforge with pyenv
 
 ```bash
-pyenv install miniforge
+pyenv install miniforge3
 ```
 And then use conda later.
 
